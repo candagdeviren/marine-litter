@@ -1,0 +1,15 @@
+@startuml
+!include style.iuml
+hide footbox
+skinparam ParticipantPadding 45
+actor Citizen as C
+participant System as S
+actor Municipality as M
+C -> S : 1. send litter report
+S -> S : 2. find nearest segment
+S -> M : 3. show new report
+M -> S : 4. verify report
+M -> S : 5. open cleanup task
+M -> S : 6. complete cleanup
+S -> C : 7. show status and points
+@enduml

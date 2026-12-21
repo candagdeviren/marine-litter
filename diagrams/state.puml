@@ -1,0 +1,13 @@
+@startuml
+!include style.iuml
+hide empty description
+left to right direction
+[*] --> Reported : submit
+Reported --> Verified : verify
+Reported --> Rejected : reject
+Verified --> Assigned : add to task
+Assigned --> Cleaned : complete task
+Cleaned --> Closed : confirm
+Rejected --> [*]
+Closed --> [*]
+@enduml
